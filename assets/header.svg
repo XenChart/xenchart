@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-label="Xenon Terminal, the desktop trading terminal by XenChart">
+  <style>
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="187" fill="#0b0d14" stroke="#222737"/>
+  <rect x="1" y="1" width="878" height="46" fill="#11141d"/>
+  <line x1="1" y1="47.5" x2="879" y2="47.5" stroke="#222737"/>
+  <text x="18" y="30" class="mono" font-size="15" font-weight="700"><tspan fill="#f1f3fa">X</tspan><tspan fill="#a89bff">e</tspan></text>
+  <line x1="52.5" y1="1" x2="52.5" y2="47" stroke="#222737"/>
+  <text x="68" y="29" class="mono" font-size="12" fill="#d3d8e6" letter-spacing="0.6">XENON TERMINAL</text>
+  <text x="776" y="29" class="mono" font-size="11" fill="#a89bff" letter-spacing="0.6">PUBLIC BETA</text>
+  <text x="18" y="104" class="sans" font-size="32" font-weight="600" fill="#f1f3fa">Xenon Terminal</text>
+  <text x="18" y="134" class="mono" font-size="13" fill="#8890a6">Desktop trading terminal by XenChart</text>
+  <text x="18" y="164" class="mono" font-size="12" fill="#8890a6">macOS  /  Windows  /  Linux</text>
+</svg>
