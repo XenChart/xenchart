@@ -38,7 +38,7 @@ Beta builds are not signed with a paid developer certificate, so your system ask
 ### macOS
 
 1. Open the `.dmg` and drag **Xenon Terminal** into **Applications**.
-2. Open the app. macOS refuses the first time.
+2. Open the app. macOS says it was not opened and offers **Move to Trash**. Click **Done** instead.
 3. Open **System Settings → Privacy & Security**, find the message about Xenon Terminal, and click **Open Anyway**.
 
 If macOS says the app is damaged, run this once in Terminal, then open the app again:
